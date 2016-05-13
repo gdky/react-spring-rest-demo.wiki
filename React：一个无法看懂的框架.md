@@ -123,3 +123,8 @@ let tr = <tr> {li} </tr>
     由于 JSX 就是 JavaScript，一些标识符像 class 和 for 不建议作为 XML 属性名。
 作为替代，React DOM 使用 className 和 htmlFor 来做对应的属性。 
 ```
+
+### 参考资料
+[组件化web](http://www.alloyteam.com/2015/11/we-will-be-componentized-web-long-text/) 对react几种固有的api有个感性认识
+[react的gitbook](https://hulufei.gitbooks.io/react-tutorial/content/webpack.html) 入门学习用
+[react中文站](http://reactjs.cn/) 同人的官方站汉化，作为手册用，版本落后了，停留在0.13，官方已经0.15了
