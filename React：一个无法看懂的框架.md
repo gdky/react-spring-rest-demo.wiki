@@ -36,3 +36,28 @@ var str = 'hello';
 var cName = 'world';   
 let li = <li className ={cName}> {str} </li>  
 ```
+
+4.定义一个React组件
+```
+const CompWrap = React.createClass({
+    //初始化事件
+    getInitialState(){
+        return {
+            data: ''
+        }
+    },
+    //事件处理
+    handleClick(){... },
+
+    //生命周期事件
+    componentDidMount(){...},
+
+    // 样式渲染
+    render(){
+        return <div>
+            <CompA onClick={this.handleClick} />
+            <CompB content={this.state.data}  />
+        </div>
+    }
+})
+```
