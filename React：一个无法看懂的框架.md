@@ -6,3 +6,33 @@ Angular：真正的框架，包含了做项目的方方面面，路由、指令�
 React：严格来说不是框架，着重解决前端MVC的（V）部分，带起了组件化浪潮，目前最热，生态圈大，坑大多被趟过，但路由、XHR这些要自己找组件组合。项目规模大的话，还需配上FLUX的数据管理框架食用。  
 
 Vue：受Augular启发，追上了React的组件化潮流，国人开发，文档优美，上手快，轻，自带路由、数据管理vux，生态圈较小，火热追赶中
+
+### 状态机
+React做的事情很简单，就是把<html><css><js>的片段包装成一个‘组件’，组件可以嵌套、组合，最后形成一个页面  
+这张图揭示了所谓的组件：  
+![](http://reactjs.cn/react/img/blog/thinking-in-react-components.png)
+
+每个组件内部维持着两类数据，props和state  
+props是组件用于接收外部传递过来的数据，state是组件内部的变化的数据，两种数据影响着组件的渲染形态。  
+这样，组件就变成一个状态机，最终的状态只取决与props参数与state参数。  
+
+### JSX编写要点
+1.在JSX文件中html标签和js可以混用，如  
+``
+let li = <li> context </li>
+``
+这是合法的，可以理解成变量li存放了一个`<li>`节点对象  
+
+2.以 `<` 开始代表进入jsx模式，`<`接着小写字母代表html标签，接着大写字母代表React组件
+```
+<div>...</div>  div元素  
+
+<Div>....</Div>  一个名称为Div的React组件  
+```
+
+3.JSX模式下用{}插入js语句
+```
+var str = 'hello';  
+var cName = 'world';   
+let li = <li className ={cName}> {str} </li>  
+```
