@@ -120,6 +120,6 @@ let tr = <tr> {li} </tr>
 9.为html元素增加css类请用className关键字
 ```
 注意:  
-    由于 JSX 就是 JavaScript，一些标识符像 class 和 for 不建议作为 XML 属性名。作为替代，React DOM 使用 className 和 htmlFor 来做对应的属性。  
-
+    由于 JSX 就是 JavaScript，一些标识符像 class 和 for 不建议作为 XML 属性名。
+作为替代，React DOM 使用 className 和 htmlFor 来做对应的属性。 
 ```
