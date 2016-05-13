@@ -103,3 +103,13 @@ return <div>
 </div>
 }
 ```
+
+7.我有洁癖，我真的不想再套一个多余的<div>了！
+用数组吧
+```
+let li = [];
+li.push(<li>some thing</li>);
+li.push(<li>another thing</li>);
+
+let tr = <tr> {li} </tr>
+```
