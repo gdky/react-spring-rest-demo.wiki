@@ -84,3 +84,22 @@ this.props.children
 ReactDom.render(<Comp > somedata </Comp>, document.getElementById('react-content'))
 
 ```
+
+6.JSX里组件只能有一个根节点  
+
+错误的方式
+```
+render(){ 
+return <div > something </div>
+<div> another thing </div>
+}
+```
+正确的方式
+```
+render(){ 
+return <div>
+<div > something </div>
+<div> another thing </div>
+</div>
+}
+```
