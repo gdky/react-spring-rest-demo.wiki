@@ -113,3 +113,13 @@ li.push(<li>another thing</li>);
 
 let tr = <tr> {li} </tr>
 ```
+
+8.JSX里不能用if-else，请用三元表达式  
+参考 [JSX中的if-else](http://reactjs.cn/react/tips/if-else-in-JSX.html)  
+
+9.为html元素增加css类请用className关键字
+```
+注意:  
+    由于 JSX 就是 JavaScript，一些标识符像 class 和 for 不建议作为 XML 属性名。作为替代，React DOM 使用 className 和 htmlFor 来做对应的属性。  
+
+```
