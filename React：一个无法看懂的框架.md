@@ -57,7 +57,30 @@ const CompWrap = React.createClass({
         return <div>
             <CompA onClick={this.handleClick} />
             <CompB content={this.state.data}  />
+            {this.props.children}
         </div>
     }
 })
+```
+
+5.React组件调用方式  
+```
+带参数调用
+
+Const Comp  = React.createClass...
+ReactDom.render(<Comp data = "somedata" />, document.getElementById('react-content'))
+
+```
+
+```
+内嵌调用
+
+Const Comp  = React.createClass{
+...
+render (){return <div>
+this.props.children
+</div>
+}}
+ReactDom.render(<Comp > somedata </Comp>, document.getElementById('react-content'))
+
 ```
